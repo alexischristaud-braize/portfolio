@@ -20,6 +20,7 @@ body {
 
 footer {
   text-align: center;
+  font-size: 1em;
 }
 
 .no-select {
@@ -380,6 +381,11 @@ body::-webkit-scrollbar {
     background-color: whitesmoke;
   }
 
+  footer {
+    text-align: center;
+    font-size: 0.7em;
+  }
+
   .titre {
     font-size: 20px;
     padding-top: 20px;
@@ -414,8 +420,8 @@ body::-webkit-scrollbar {
     display: block;
   }
 
-  .profil ul li  {
-    margin-bottom: 10px
+  .profil ul li {
+    margin-bottom: 10px;
   }
 
   .timeline-item {
