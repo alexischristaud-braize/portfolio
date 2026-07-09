@@ -370,6 +370,10 @@ body::-webkit-scrollbar {
   font-weight: 800;
 }
 
+.profil {
+  margin-left: 10px;
+}
+
 @media (max-width: 500px) {
   html {
     background-image: none;
@@ -406,8 +410,12 @@ body::-webkit-scrollbar {
     padding: 1em;
   }
 
-  .label {
+  .nomprenom {
     display: block;
+  }
+
+  .profil ul li  {
+    margin-bottom: 10px
   }
 
   .timeline-item {
