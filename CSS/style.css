@@ -18,6 +18,10 @@ body {
   background-color: transparent;
 }
 
+footer {
+  text-align: center;
+}
+
 .no-select {
   user-select: none;
 }
@@ -246,7 +250,6 @@ h4 {
   background-color: transparent;
   border: none;
   border: #343a34 1px solid;
-
 }
 
 .accordion-collapse {
@@ -259,10 +262,8 @@ h4 {
 }
 
 .accordion-item:not(:first-of-type) {
-    border: 1px solid black;
-
+  border: 1px solid black;
 }
-
 
 .accordion-item {
   border: #343a34 1px solid;
@@ -362,7 +363,13 @@ body::-webkit-scrollbar {
 }
 
 .form-moi {
-  font-size: 1em;
+  font-size: 1.2em;
+}
+
+.label {
+  font-weight: 800;
+  text-decoration: none;
+
 }
 
 @media (max-width: 500px) {
